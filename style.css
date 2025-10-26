@@ -1,0 +1,299 @@
+/* 🌐 RESET DASAR */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f7fbff;
+  color: #1e2a35;
+  line-height: 1.6;
+}
+
+/* 🌟 NAVBAR */
+header {
+  background: linear-gradient(to right, #4da6ff, #6ec1ff);
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 85%;
+  margin: auto;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  padding: 8px 14px;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* 🏠 HERO SECTION */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 80px 10%;
+  background: linear-gradient(to bottom right, #e3f2ff, #ffffff);
+}
+
+.hero img {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  color: #004a99;
+}
+
+.hero-text h1 span {
+  color: #0099ff;
+}
+
+.hero-text p {
+  margin: 10px 0 20px;
+  font-size: 1.1rem;
+}
+
+.btn {
+  display: inline-block;
+  background: #0099ff;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background: #007acc;
+}
+
+/* 🙋‍♂️ ABOUT */
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 80px 10%;
+  background: #ffffff;
+}
+
+.about img {
+  width: 350px;
+  border-radius: 12px;
+  margin-right: 40px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.about-text {
+  max-width: 500px;
+}
+
+.about-text h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #004a99;
+}
+
+.about-text p {
+  margin-bottom: 20px;
+}
+
+.about-text table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.about-text td {
+  padding: 6px 8px;
+}
+
+/* 💼 PORTFOLIO */
+.portfolio {
+  padding: 80px 10%;
+  background: #f0f8ff;
+  text-align: center;
+}
+
+.portfolio h2 {
+  color: #004a99;
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.portfolio-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.portfolio-item {
+  background: #fff;
+  border-radius: 12px;
+  width: 300px;
+  padding-bottom: 20px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.portfolio-item:hover {
+  transform: translateY(-8px);
+}
+
+.portfolio-item img {
+  width: 100%;
+  border-radius: 12px 12px 0 0;
+}
+
+.portfolio-item h3 {
+  margin-top: 15px;
+  color: #0099ff;
+}
+
+/* 📬 CONTACT */
+.contact {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 80px 10%;
+  background: #ffffff;
+}
+
+.contact img {
+  width: 350px;
+  border-radius: 12px;
+  margin-right: 40px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form {
+  max-width: 450px;
+}
+
+.contact-form h2 {
+  color: #004a99;
+  margin-bottom: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #cce0ff;
+  border-radius: 8px;
+}
+
+.contact-form button {
+  background: #0099ff;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.contact-form button:hover {
+  background: #007acc;
+}
+
+.social-links {
+  margin-top: 15px;
+}
+
+.social-links a {
+  margin-right: 15px;
+  color: #0099ff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.social-links a:hover {
+  text-decoration: underline;
+}
+
+/* ⚙️ FOOTER */
+footer {
+  background: #4da6ff;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 60px;
+}
+
+/* 📱 RESPONSIVE */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    background: #4da6ff;
+    padding: 10px;
+    border-radius: 8px;
+  }
+
+  .about, .contact {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about img,
+  .contact img {
+    margin: 0 0 20px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+/* ✨ Efek animasi fade-in */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-in.appear {
+  opacity: 1;
+  transform: translateY(0);
+}
